@@ -12,10 +12,16 @@
 
 ### ローカル開発
 
+Node.js 24.x（LTS）を使用してください。`.nvmrc` と `.node-version` に対象バージョンを指定しています。
+
 ```bash
-npm install
+nvm install
+nvm use
+npm ci
 npm run dev
 ```
+
+nvm を使用しない場合は、Node.js 24.x を用意してから `npm ci` を実行してください。
 
 ### 検証
 
@@ -23,6 +29,7 @@ npm run dev
 npm run lint
 npm run typecheck
 npm run build
+npm audit --audit-level=high
 ```
 
 ### URL
